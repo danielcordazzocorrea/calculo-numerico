@@ -26,6 +26,11 @@ python -m jupyterlab
 
 No JupyterLab, abra o notebook da atividade e execute as células em ordem. Os GIFs, gráficos e demais resultados salvos podem ser acessados pelos links da tabela. Para visualizar o dashboard da Prática III, baixe a pasta de resultados e abra o arquivo `dashboard.html` no navegador.
 
+## Material de apoio
+
+- [Stencil de comandos básicos em Python](comandos-basicos-python/README.md), com a imagem original e a transcrição.
+- [Café com erro](literatura%20matem%C3%A1tica/README.md), poema sobre aproximações em Cálculo Numérico.
+
 ## Material da disciplina
 
 Os notebooks de aula ficam no [repositório da professora](https://github.com/rjlobosco/unifesp/tree/main).
