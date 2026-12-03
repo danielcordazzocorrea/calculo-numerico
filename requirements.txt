@@ -1,0 +1,2 @@
+-r Atividade 3/requirements.txt
+scipy
